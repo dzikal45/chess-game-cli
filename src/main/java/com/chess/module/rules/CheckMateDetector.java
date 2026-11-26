@@ -22,9 +22,11 @@ public class CheckMateDetector {
         return !hasLegalMove(board, color);
     }
 
-    // public boolean hasLegalMove(Board board, Color color){
-    //     for(Position from : board.getPiecePositions(color)){
-    //         for()
-    //     }
-    // }
+    public boolean hasLegalMove(Board board, Color color){
+        // for(Position from : board.getPiecePositions(color)){
+            
+        // }
+        //TODO implement legalMove
+        return false;
+    }
 }
